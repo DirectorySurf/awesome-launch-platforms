@@ -13,6 +13,7 @@
 * [StartupBase](https://startupbase.io) – Share your startup and connect with makers.
 * [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
+* [GreatestStartups](https://greateststartups.com) - Free daily launch board ranked only by upvotes; every launch keeps a permanent, search- and AI-readable product page.
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
 
