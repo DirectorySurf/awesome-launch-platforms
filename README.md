@@ -7,7 +7,7 @@
 ## 🌐 General Launch Platforms
 
 * [Product Hunt](https://www.producthunt.com) – The go-to platform for launching tech products and startups.
-* [SemiLaunch](https://semilaunch.com] - Weekly Launch Platform.
+* [SemiLaunch](https://semilaunch.com) - Weekly Launch Platform.
 * [BuildBoard](https://altern.ai/buildboard) – AI product launchpad for makers.
 * [BetaList](https://betalist.com) – Launch your startup to get early feedback from early adopters.
 * [Betapage](https://betapage.co) – Discover and launch new startups daily.
