@@ -16,6 +16,7 @@
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
+* [SaaSquirrel](https://www.saasquirrel.com) – Free, hand-reviewed weekly launches for indie apps, SaaS and developer tools, with followed links on every listing.
 
 ---
 
