@@ -46,6 +46,7 @@
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
 * [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+* [MakerIndex](https://makerindex.dev) – Free index of small software that AI assistants search, with facts to check before installing. Listing is never paid.
 
 
 ---
