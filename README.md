@@ -16,6 +16,7 @@
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
+* [RankCert](https://rankcert.com) – Weekly launch board for indie makers: launch free, collect upvotes, earn a dofollow badge link.
 
 ---
 
