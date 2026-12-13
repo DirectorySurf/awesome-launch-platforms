@@ -46,6 +46,7 @@
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
 * [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+* [Shortlist SaaS](https://shortlistsaas.com/for-founders) – SaaS directory where people describe a need and see listed products ranked by an AI fit score. Founders can list up to 5 products for free.
 
 
 ---
