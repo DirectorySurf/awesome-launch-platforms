@@ -41,6 +41,7 @@
 * [Altern](https://altern.ai) – AI product directory for makers.
 * [AI Directory](https://aidirectory.wiki) - The Best AI Tools List
 * [AI Dir](https://aidir.wiki) - First AI Directory of the world!
+* [AI Tool Compass](https://aitoolcompass.net) – Independent AI tools directory with sourced, dated pricing, free-plan and API facts, and an open CC BY 4.0 dataset.
 * [uNeed](https://uneed.best) – Discover and share AI tools.
 * [There’s An AI For That](https://theresanai.com) – Submit your AI product for discovery.
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
