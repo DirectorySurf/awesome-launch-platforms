@@ -25,6 +25,7 @@
 * [Makerlog](https://getmakerlog.com) – Launch and build in public with a supportive community.
 * [WIP](https://wip.co) – Work on your ideas and get noticed by fellow makers.
 * [Side Project Stack](https://sideprojectstack.com) – Showcase your product and tech stack to other indie makers.
+* [AfterPrompt](https://afterpromptapp.com) - Share what you built with AI and the prompt behind it, get feedback and meet other makers. Free.
 
 ---
 
