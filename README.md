@@ -64,6 +64,7 @@
 * [Remote Tools](https://www.remote.tools) – Focused on tools for remote workers and teams.
 * [ToolFinder](https://toolfinder.wiki) - Discover & browse thousands of productivity tools. 
 * [Open Saas Directory](https://opensaas.directory) – Discover and explore curated open-source SaaS projects and self-hosted alternatives.
+* [Play Dle Games](https://playdlegames.com/submit) – Curated daily browser puzzle ("-dle") hub and directory accepting free no-login game submissions from indie web game creators.
 
 
 ---
