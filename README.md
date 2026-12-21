@@ -16,6 +16,8 @@
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
+* [Penguin Startup](https://penguinstartup.com) – Startup directory with daily launches and free, human-reviewed listings (dofollow link with a badge on your homepage).
+* [Hawk Startup](https://hawkstartup.com) – Startup directory with paid, human-reviewed listings: a permanent page with a dofollow link, live within 24 hours.
 
 ---
 
@@ -46,6 +48,7 @@
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
 * [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+* [AI Services Index](https://aiservicesindex.com) – Categorized directory of AI tools and services with free, human-reviewed listings.
 
 
 ---
@@ -64,6 +67,7 @@
 * [Remote Tools](https://www.remote.tools) – Focused on tools for remote workers and teams.
 * [ToolFinder](https://toolfinder.wiki) - Discover & browse thousands of productivity tools. 
 * [Open Saas Directory](https://opensaas.directory) – Discover and explore curated open-source SaaS projects and self-hosted alternatives.
+* [SecTools.dev](https://sectools.dev) – Directory of security tools, open-source and commercial, with free, human-reviewed listings.
 
 
 ---
