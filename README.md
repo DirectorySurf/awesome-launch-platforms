@@ -16,6 +16,7 @@
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
+* [Webapps Directory](https://webapps.directory) – Curated directory of web apps and SaaS tools with free submission queue.
 
 ---
 
@@ -46,6 +47,7 @@
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
 * [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+* [MCPizy](https://mcpizy.com) – Directory and discovery catalog of 900+ Model Context Protocol (MCP) servers with live security audit links.
 
 
 ---
@@ -54,6 +56,7 @@
 
 * [MacNative](https://macnative.io) – Hand-picked directory of the best macOS apps, with screenshots for every listing.
 * [Awesome Mac Launch Platforms](https://github.com/macnative/awesome-mac-launch-platforms) – Curated list of where to launch a macOS app specifically — submission platforms, subreddits, GitHub awesome lists, and newsletters.
+* [PWA Directory](https://pwa.directory) – Directory of Progressive Web Apps (PWAs) with install guides, categories, and free submissions.
 
 ---
 
@@ -64,6 +67,7 @@
 * [Remote Tools](https://www.remote.tools) – Focused on tools for remote workers and teams.
 * [ToolFinder](https://toolfinder.wiki) - Discover & browse thousands of productivity tools. 
 * [Open Saas Directory](https://opensaas.directory) – Discover and explore curated open-source SaaS projects and self-hosted alternatives.
+* [Boilerplates Directory](https://boilerplates.directory) – Curated directory comparing production SaaS boilerplates, starter kits, and developer templates.
 
 
 ---
