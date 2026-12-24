@@ -54,6 +54,7 @@
 
 * [MacNative](https://macnative.io) – Hand-picked directory of the best macOS apps, with screenshots for every listing.
 * [Awesome Mac Launch Platforms](https://github.com/macnative/awesome-mac-launch-platforms) – Curated list of where to launch a macOS app specifically — submission platforms, subreddits, GitHub awesome lists, and newsletters.
+* [IndieMarkdowns](https://indiemarkdowns.com/) – Free directory of deals on independent Mac apps, iOS apps and developer tools, where makers can list a deal for free.
 
 ---
 
