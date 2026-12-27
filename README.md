@@ -16,6 +16,7 @@
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
+* [RankInPublic](https://rankinpublic.xyz/agents) – Curated SaaS directory & weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`).
 
 ---
 
