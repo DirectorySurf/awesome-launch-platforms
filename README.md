@@ -17,6 +17,8 @@
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now.
 * [Launch Llama Directory](https://tools.launchllama.co) - Submit your product and get discovered in our 55k newsletter. 
 
+* [LaunchRoster](https://launchroster.windseed.app) – Free launch platform directory and queue comparison for indie SaaS founders.
+
 ---
 
 ## 💡 Indie Maker Communities
@@ -74,6 +76,8 @@
 * [Carrd](https://carrd.co) – Quickly spin up a landing page for your launch.
 * [Substack](https://substack.com) – Build an audience and launch with a newsletter.
 * [Startup Tools List](https://startuptoolslist.com) – Discover tools to help launch and grow.
+
+* [TeardownDesk Launch Directories Benchmark](https://audit.windtask.com/directories) – Free interactive comparison of 50 launch directories with CSV sample export and instant landing page audit.
 
 ---
 
