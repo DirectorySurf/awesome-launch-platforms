@@ -46,6 +46,9 @@
 * [Futurepedia](https://futurepedia.wiki) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
 * [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+* [Agent Index](https://aiagentindex.com/get-listed/) – Directory of AI agents, agent tools, MCP servers and public APIs. Places are paid.
+* [itjustclicked](https://itjustclicked.com/get-listed) – Shortlists of software, AI tools, agencies and services, sorted by the kind of buyer each company suits. Places are paid.
+* [Lister](https://www.lister.ai/companies) – Top 10 rankings of AI tools, SaaS and agencies. Places are paid.
 
 
 ---
