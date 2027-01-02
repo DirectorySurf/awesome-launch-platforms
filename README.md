@@ -64,6 +64,7 @@
 * [Remote Tools](https://www.remote.tools) – Focused on tools for remote workers and teams.
 * [ToolFinder](https://toolfinder.wiki) - Discover & browse thousands of productivity tools. 
 * [Open Saas Directory](https://opensaas.directory) – Discover and explore curated open-source SaaS projects and self-hosted alternatives.
+* [SponsorRadar](https://www.sponsorradar.io) – Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking.
 
 
 ---
