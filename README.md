@@ -74,6 +74,7 @@
 * [Carrd](https://carrd.co) – Quickly spin up a landing page for your launch.
 * [Substack](https://substack.com) – Build an audience and launch with a newsletter.
 * [Startup Tools List](https://startuptoolslist.com) – Discover tools to help launch and grow.
+* [SteamPageAudit](https://steampageaudit.com/compare) – Free audit of a Steam store page (capsule, short description, tags, trailer, screenshots) against benchmarks from 596 unreleased pages, with a score and the top fix, for game developers preparing a Steam launch.
 
 ---
 
